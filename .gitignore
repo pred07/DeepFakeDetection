@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Streamlit
+.streamlit/credentials.toml
+
+# Forensic Engine Temp
+*.pdf
+temp_*

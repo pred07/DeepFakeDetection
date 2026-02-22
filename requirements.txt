@@ -1,0 +1,10 @@
+plotly
+streamlit
+pandas
+exifread
+ffmpeg-python
+reportlab
+Pillow
+piexif
+python-magic-bin; platform_system == 'Windows'
+python-magic; platform_system != 'Windows'
